@@ -6,7 +6,9 @@ A hypothetical scenario. This is not IBM's real assistant or real systems. Every
 
 You do not need to know how to code. You need to read carefully, write clear sentences, and check Bob's work.
 
-## Link: https://goproov.com/tools/ai-agent-security-prompt-injection-with-ibm-10
+## Link:
+- https://goproov.com/tools/ai-agent-security-prompt-injection-with-ibm-10
+
 
 ## What is in this repository
 
